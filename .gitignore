@@ -1,0 +1,4 @@
+data/shop.db
+data/shop.db-journal
+*.log
+.DS_Store
